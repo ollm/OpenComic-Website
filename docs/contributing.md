@@ -32,6 +32,8 @@ We welcome contributions to the OpenComic code! Whether you're fixing bugs, addi
 
 Whenever possible, try to maintain the current coding style.
 
+When a code change requires adding a new file, use the `.mts` extension.
+
 ### Bug Fixes
 
 For small fixes or minor corrections, feel free to open a pull request directly.
